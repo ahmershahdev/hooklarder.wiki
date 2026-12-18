@@ -12,7 +12,7 @@ cd hooklarder
 cp .env.example .env
 ```
 
-Generate unique passwords and tokens and configure your webhook source and encryption key. Follow the [installation guide](https://ahmershahdev.github.io/hooklarder/docs/) for the exact environment settings.
+Generate unique passwords and tokens and configure your webhook source and encryption key. Follow the [installation guide](https://hooklarder.ahmershah.dev/docs/) for the exact environment settings.
 
 ```sh
 docker compose up -d --build

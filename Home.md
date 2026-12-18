@@ -4,8 +4,8 @@
   <h1>HookLarder</h1>
   <p>Keep incoming webhooks, detect format changes, and replay on demand.</p>
   <p>
-    <a href="https://ahmershahdev.github.io/hooklarder/">Website</a> ·
-    <a href="https://ahmershahdev.github.io/hooklarder/docs/">Installation</a> ·
+    <a href="https://hooklarder.ahmershah.dev/">Website</a> ·
+    <a href="https://hooklarder.ahmershah.dev/docs/">Installation</a> ·
     <a href="https://github.com/ahmershahdev/hooklarder/releases/latest">Release</a> ·
     <a href="https://github.com/ahmershahdev/hooklarder/wiki">Wiki</a>
   </p>
@@ -33,7 +33,7 @@ cp .env.example .env
 ```
 
 Set distinct passwords and API credentials, an encryption key, and your source definitions in `.env` using the
-[installation guide](https://ahmershahdev.github.io/hooklarder/docs/).
+[installation guide](https://hooklarder.ahmershah.dev/docs/).
 Start the stack with `docker compose up -d --build`.
 Access your console at `http://localhost:3000/app/`. For Kubernetes, see the [Helm chart](https://github.com/ahmershahdev/hooklarder/blob/main/charts/hooklarder/README.md).
 
