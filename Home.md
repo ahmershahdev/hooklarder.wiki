@@ -22,6 +22,23 @@ The self-hosted interface with synthetic fixture events and redacted payload sam
 | **Event archive and delivery history** | **Format change detection** |
 | ![Event details and replay](https://raw.githubusercontent.com/ahmershahdev/hooklarder/main/docs/screenshots/events.webp) | ![Format history](https://raw.githubusercontent.com/ahmershahdev/hooklarder/main/docs/screenshots/formats.webp) |
 
+## Verified quality
+
+**100% branch, statement, function and line coverage** across 53 application TypeScript source files.
+The [verified main-branch CI run](https://github.com/ahmershahdev/hooklarder/actions/runs/50536665610) on
+December 19, 2026 passed all 393 tests. CI enforces 100% coverage for every measured source file using
+Vitest, V8, Chromium, MongoDB and NATS JetStream.
+
+| Coverage metric | Covered / total | Result |
+| --- | ---: | ---: |
+| Branches | 1,604 / 1,604 | **100%** |
+| Statements | 1,837 / 1,837 | **100%** |
+| Functions | 375 / 375 | **100%** |
+| Lines | 1,571 / 1,571 | **100%** |
+
+See [Operations](Operations#verification) for test commands, coverage reports, accessibility checks,
+five-client Docker testing, load benchmarks and recovery results.
+
 ## Quick start
 
 Install Docker with Compose and Node.js 24, then clone and configure the project.
@@ -115,10 +132,19 @@ erDiagram
 
 See the [changelog](https://github.com/ahmershahdev/hooklarder/blob/main/CHANGELOG.md) and [security policy](https://github.com/ahmershahdev/hooklarder/blob/main/SECURITY.md).
 
+## Public documentation site
+
+The public site includes responsive pages, canonical URLs, Open Graph images, JSON-LD software and breadcrumb
+schemas, a custom favicon and 404 page. Its [sitemap](https://hooklarder.ahmershah.dev/sitemap.xml),
+[robots.txt](https://hooklarder.ahmershah.dev/robots.txt), [llms.txt](https://hooklarder.ahmershah.dev/llms.txt)
+and [llms-full.txt](https://hooklarder.ahmershah.dev/llms-full.txt) describe the public content.
+Self-hosted console pages are excluded from indexing. The production web service uses content-hashed assets,
+Brotli and gzip compression, and no-store private responses.
+
 ## Documentation
 
 - [Installation](Installation) — Docker Compose, Helm and the local console.
 - [Security](Security) — data handling, authentication and operational boundaries.
 - [Operations](Operations) — replay, monitoring, backup and recovery.
-- [Helm package](https://artifacthub.io/packages/helm/hooklarder/hooklarder) and [Tekton package](https://artifacthub.io/packages/tekton-task/hooklarder-tekton/hooklarder-replay), both with Verified Publisher status.
+- [Helm package](https://artifacthub.io/packages/helm/hooklarder/hooklarder) and [Tekton package](https://artifacthub.io/packages/tekton-task/hooklarder-tekton/hooklarder-replay), both signed and displaying Verified Publisher status. [Catalog status and signature verification](Security#release-integrity).
 - [Full configuration and API reference](https://github.com/ahmershahdev/hooklarder#readme).

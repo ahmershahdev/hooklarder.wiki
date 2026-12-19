@@ -19,6 +19,14 @@ Read the [security policy](https://github.com/ahmershahdev/hooklarder/blob/main/
 
 ## Release integrity
 
-Both catalogs provide Sigstore-signed release assets; Helm charts also provide OpenPGP provenance. See the [catalog verification guide](https://github.com/ahmershahdev/hooklarder/blob/main/docs/artifact-hub.md).
+The v1.0.5 [Helm chart](https://artifacthub.io/packages/helm/hooklarder/hooklarder) and
+[Tekton task](https://artifacthub.io/packages/tekton-task/hooklarder-tekton/hooklarder-replay)
+both display Signed and Verified Publisher status. Helm has OpenPGP provenance, Tekton embeds a native
+Trusted Resources signature, and both catalogs provide independently verifiable Sigstore release assets.
+See the [catalog verification guide](https://github.com/ahmershahdev/hooklarder/blob/main/docs/artifact-hub.md).
 
-The [v1.0.3 release](https://github.com/ahmershahdev/hooklarder/releases/tag/v1.0.3) uses a minimal shell-free Node.js runtime. The [released image scan](https://github.com/ahmershahdev/hooklarder/actions/runs/50512528976) found zero high or critical findings on AMD64 and ARM64. Full vulnerability reports are available in the workflow artifacts.
+The [Official badge application](https://github.com/artifacthub/hub/issues/5004) and
+[native Tekton package-logo request](https://github.com/artifacthub/hub/issues/5005) are awaiting upstream review.
+Each package has a distinct logo centered in its README.
+
+The [v1.0.5 release](https://github.com/ahmershahdev/hooklarder/releases/tag/v1.0.5) uses a minimal shell-free Node.js runtime. The [released image scan](https://github.com/ahmershahdev/hooklarder/actions/runs/50524100156) found zero high or critical findings on AMD64 and ARM64. Full vulnerability reports are available in the workflow artifacts.
