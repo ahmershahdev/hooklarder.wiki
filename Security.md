@@ -20,3 +20,5 @@ Read the [security policy](https://github.com/ahmershahdev/hooklarder/blob/main/
 ## Release integrity
 
 Both catalogs provide Sigstore-signed release assets; Helm charts also provide OpenPGP provenance. See the [catalog verification guide](https://github.com/ahmershahdev/hooklarder/blob/main/docs/artifact-hub.md).
+
+The [v1.0.3 release](https://github.com/ahmershahdev/hooklarder/releases/tag/v1.0.3) uses a minimal shell-free Node.js runtime. The [released image scan](https://github.com/ahmershahdev/hooklarder/actions/runs/50512528976) found zero high or critical findings on AMD64 and ARM64. Full vulnerability reports are available in the workflow artifacts.

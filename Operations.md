@@ -20,4 +20,4 @@ Bulk replay snapshots matching event IDs with a controlled dispatch rate. Pause 
 
 ## Verification
 
-Run `npm run test:compose` for service-failure recovery and five independent client containers. Each client checks signed intake, duplicate and replay concurrency, format baselines, access permissions, export and bulk replay. Run `npm run test:load` for measured throughput and outage recovery.
+Run `npm run test:compose` for service-failure recovery and five independent client containers. Each client checks signed intake, duplicate and replay concurrency, format baselines, access permissions, export and bulk replay. Run `npm run test:load` for measured throughput and outage recovery, or `npm run test:load -- --stress` for 64 concurrent clients and 2,250 events. The [v1.0.3 stress run](https://github.com/ahmershahdev/hooklarder/actions/runs/50511609065) recovered all 250 outage events in 4.33 seconds, with zero observed repeat deliveries.
