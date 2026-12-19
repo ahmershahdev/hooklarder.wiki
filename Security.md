@@ -16,3 +16,7 @@ HookLarder verifies HMAC signatures on raw bytes before storing events. Source c
 Webhook bodies are preserved as inert bytes. The console displays redacted JSON as text. Installations receiving file content need downstream malware scanning and validation. An ingress proxy and source retention help bound distributed attacks and storage growth.
 
 Read the [security policy](https://github.com/ahmershahdev/hooklarder/blob/main/SECURITY.md) for private vulnerability reporting, and [configuration reference](https://github.com/ahmershahdev/hooklarder#readme) for deployment controls.
+
+## Release integrity
+
+Both catalogs provide Sigstore-signed release assets; Helm charts also provide OpenPGP provenance. See the [catalog verification guide](https://github.com/ahmershahdev/hooklarder/blob/main/docs/artifact-hub.md).

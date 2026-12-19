@@ -6,4 +6,5 @@
 - [Operations](Operations)
 - [Public site](https://hooklarder.ahmershah.dev/)
 - [Repository](https://github.com/ahmershahdev/hooklarder)
-- [Artifact Hub catalogs](https://artifacthub.io/packages/search?ts_query_web=hooklarder)
+- [Helm package](https://artifacthub.io/packages/helm/hooklarder/hooklarder)
+- [Tekton package](https://artifacthub.io/packages/tekton-task/hooklarder-tekton/hooklarder-replay)

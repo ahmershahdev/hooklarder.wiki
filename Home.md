@@ -120,5 +120,5 @@ See the [changelog](https://github.com/ahmershahdev/hooklarder/blob/main/CHANGEL
 - [Installation](Installation) — Docker Compose, Helm and the local console.
 - [Security](Security) — data handling, authentication and operational boundaries.
 - [Operations](Operations) — replay, monitoring, backup and recovery.
-- [Artifact Hub catalogs](https://artifacthub.io/packages/search?ts_query_web=hooklarder).
+- [Helm package](https://artifacthub.io/packages/helm/hooklarder/hooklarder) and [Tekton package](https://artifacthub.io/packages/tekton-task/hooklarder-tekton/hooklarder-replay), both with Verified Publisher status.
 - [Full configuration and API reference](https://github.com/ahmershahdev/hooklarder#readme).

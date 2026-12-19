@@ -17,3 +17,7 @@ Bulk replay snapshots matching event IDs with a controlled dispatch rate. Pause 
 - [Measured throughput and recovery](https://github.com/ahmershahdev/hooklarder/blob/main/docs/performance.md)
 - [Changelog](https://github.com/ahmershahdev/hooklarder/blob/main/CHANGELOG.md)
 - [Release archives and installation](https://github.com/ahmershahdev/hooklarder/releases/latest)
+
+## Verification
+
+Run `npm run test:compose` for service-failure recovery and five independent client containers. Each client checks signed intake, duplicate and replay concurrency, format baselines, access permissions, export and bulk replay. Run `npm run test:load` for measured throughput and outage recovery.
